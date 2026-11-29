@@ -1074,3 +1074,6 @@ sup { line-height: 0; font-size: 0.7em; }
 }
 .for-graders summary:focus-visible { outline: 2px solid var(--accent-pink-dark); outline-offset: 3px; }
 .for-graders[open] summary { margin-bottom: 1rem; }
+
+/* Leave room for the sticky nav when a link jumps to a section. */
+[id] { scroll-margin-top: 6rem; }
