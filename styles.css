@@ -943,3 +943,27 @@ a:focus-visible, button:focus-visible, .hub-card:focus-visible {
     .nav-drop.open .nav-drop-menu { display: block; transform: none; }
     .nav-drop-menu a { padding-left: calc(var(--container-padding) + 1rem); }
 }
+
+/* ============================================
+   BRAND GUIDE DETAILS
+   A usage line under each paint chip, and a short note under the adjective
+   chips explaining each word.
+   ============================================ */
+.swatch-meta .swatch-role { display: block; margin-top: 0.3rem; color: var(--text-secondary); line-height: 1.35; }
+.adjective-notes div {
+    display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.2rem; align-items: center;
+    padding: 0.9rem 0; border-bottom: 1px dashed var(--accent-pink-dark);
+}
+.adjective-notes div:last-child { border-bottom: none; }
+.adjective-notes dt {
+    justify-self: start;
+    font-family: var(--font-display); font-size: 1.1rem; font-style: italic;
+    background-color: var(--white);
+    border: 1px dashed var(--accent-pink-dark); padding: 0.45rem 1.1rem;
+    transform: rotate(-1.2deg);
+}
+.adjective-notes div:nth-child(even) dt { transform: rotate(1deg); }
+.adjective-notes dd { margin: 0; color: var(--text-secondary); }
+@media (max-width: 600px) {
+    .adjective-notes div { grid-template-columns: 1fr; gap: 0.6rem; }
+}
