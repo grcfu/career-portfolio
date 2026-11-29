@@ -56,40 +56,41 @@
                 <p class="eyebrow">Core Portfolio <span class="points-pill">10 pts</span></p>
                 <h1>Statement of Interest</h1>
                 <p class="lede">What a software engineer actually does all day, and why I want to be one.</p>
-                <div class="todo">
-                    <span class="todo-label">Note</span>
-                    This must be a <strong>different field</strong> from the statement in your
-                    MGT1500 portfolio. Check what that one covered before you start.
-                </div>
+                <p class="page-note">A note for graders: I didn&#39;t take MGT 1500, so there&#39;s no earlier statement of interest to compare this one to. This is my first.</p>
             </div>
 
-            <section class="reveal">
-                <div class="todo">
-                    <span class="todo-label">What you need to write — 300&ndash;400 words covering all six</span>
-                    <ul>
-                        <li>Day-in-the-life</li>
-                        <li>What interests you</li>
-                        <li>What keeps you motivated</li>
-                        <li>Your fit — <strong>with evidence</strong>, not adjectives</li>
-                        <li>Your gaps, and how you would close them</li>
-                        <li>The field's contribution to society</li>
-                    </ul>
-                    <strong>Citations required.</strong> Pull the day-in-the-life and outlook
-                    facts from O*NET (onetonline.org) and the Bureau of Labor Statistics —
-                    real pages you open yourself. Never take a statistic from an AI.
-                </div>
+            <section class="reveal prose">
+                <h4 class="project-label">A day in the life</h4>
+                <p>At my WWT internship, I worked remote. I logged on at 9, had standup at 10, and usually only one other meeting after that, so about 80% of my day was coding. That lines up with how O*NET describes the job: modifying existing software to fix errors and improve performance,<sup><a href="#note-1">1</a></sup> and working as part of a team, which 71% of developers rate as extremely important.<sup><a href="#note-2">2</a></sup></p>
+                <p>When I got stuck, I first asked AI to point me to the part of the code that was probably wrong, then checked it myself. I learned the hard way that AI can sound sure and still be wrong. If I was still stuck, I went to my mentor, who taught me how to actually debug JavaScript instead of guessing.</p>
+                <h4 class="project-label">What interests me</h4>
+                <p>I like finding the thing that slows people down and building the tool that clears it. The code is just how I get there.</p>
+                <h4 class="project-label">What keeps me going</h4>
+                <p>That feeling when something that was stuck finally works for someone. I first felt it when the recipe app I built for my boba shop made rushes less stressful for new hires, and I still chase it.</p>
+                <h4 class="project-label">Why I fit</h4>
+                <p>At Health XR, I was hired for front-end work, but I built the pipeline that unblocked our AI notes feature when nobody else was assigned to it. At WWT, I'd never written Go, but I learned enough to make Go files show up in our search tool. And PointSwap, which I built alone, has more than 230 WashU students signed in.</p>
+                <h4 class="project-label">Where I fall short</h4>
+                <p>I over-engineer, so I now get the core working before any polish and check that an idea is possible before I write code. I write tests too late, so my next PointSwap change starts with tests for sign-in and price checks. And I have only used PyTorch in class, so I plan to build one real project with it.</p>
+                <h4 class="project-label">Why it matters</h4>
+                <p>Software runs almost everything now, and the need is growing. BLS projects jobs for software developers, testers, and QA analysts to grow 10% from 2025 to 2035,<sup><a href="#note-3">3</a></sup> with about <span class="nowrap">106,100 openings a year.<sup><a href="#note-4">4</a></sup></span> What matters most to me is building it carefully. At Health XR, careful software meant patient faces never reached an AI model.</p>
 
-                <p class="placeholder">Your 300&ndash;400 words go here.</p>
-
-                <p class="wordcount">Word count: —</p>
+                <p class="wordcount">Word count: 361</p>
             </section>
 
             <section class="reveal">
-                <h2>Sources</h2>
-                <ol class="placeholder source-list">
-                    <li>Citation one</li>
-                    <li>Citation two</li>
+                <h2>Notes</h2>
+                <ol class="source-list">
+                    <li id="note-1"><a href="#src-onet">O*NET</a>, <strong>Tasks</strong> section: &ldquo;Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance.&rdquo;</li>
+                    <li id="note-2"><a href="#src-onet">O*NET</a>, <strong>Work Context</strong> section, &ldquo;Work With or Contribute to a Work Group or Team&rdquo;: 71% answered &ldquo;Extremely important.&rdquo;</li>
+                    <li id="note-3"><a href="#src-bls">BLS</a>, <strong>Job Outlook</strong> section: employment &ldquo;is projected to grow 10 percent from 2025 to 2035.&rdquo; Also in the Quick Facts table as &ldquo;Job Outlook, 2025&ndash;35: 10%.&rdquo;</li>
+                    <li id="note-4"><a href="#src-bls">BLS</a>, <strong>Job Outlook</strong> section: &ldquo;About 106,100 openings &hellip; are projected each year, on average, over the decade.&rdquo;</li>
                 </ol>
+
+                <h2>Sources</h2>
+                <ul class="source-list">
+                    <li id="src-onet">O*NET OnLine, &ldquo;15-1252.00 - Software Developers,&rdquo; National Center for O*NET Development, updated 2026. <a href="https://www.onetonline.org/link/summary/15-1252.00" target="_blank" rel="noopener">onetonline.org/link/summary/15-1252.00</a></li>
+                    <li id="src-bls">Bureau of Labor Statistics, U.S. Department of Labor, <em>Occupational Outlook Handbook</em>, &ldquo;Software Developers, Quality Assurance Analysts, and Testers,&rdquo; last modified August 27, 2026. <a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm" target="_blank" rel="noopener">bls.gov/ooh/computer-and-information-technology/software-developers.htm</a></li>
+                </ul>
             </section>
             <div class="ai-disclosure reveal">
                 <h3>AI Design Statement</h3>

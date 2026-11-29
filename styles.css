@@ -989,3 +989,18 @@ a:focus-visible, button:focus-visible, .hub-card:focus-visible {
 .project .btn-row { margin-top: 1.8rem; }
 .project-print { max-width: 640px; margin: 2.6rem 0 2.4rem 0.4rem; }
 .nowrap { white-space: nowrap; }
+
+/* ============================================
+   PROSE
+   Long-form writing pages: keep lines at a readable length, and stop
+   footnote numbers from pushing lines apart.
+   ============================================ */
+.prose p { max-width: 68ch; text-wrap: pretty; }
+.prose .wordcount { max-width: none; }
+sup { line-height: 0; font-size: 0.7em; }
+.page-note {
+    max-width: 60ch; margin-top: 1rem; padding-left: 0.9rem;
+    border-left: 2px solid var(--accent-pink); font-size: 0.9rem; font-style: italic; color: var(--text-secondary);
+}
+.source-list li + li { margin-top: 0.5rem; }
+.source-list + h2 { margin-top: 2rem; }
