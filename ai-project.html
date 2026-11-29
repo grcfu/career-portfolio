@@ -58,64 +58,59 @@
                 <p class="lede">A real problem I worked on with AI, and which parts of the work were mine.</p>
             </div>
 
-            <section class="reveal">
-                <div class="todo">
-                    <span class="todo-label">The biggest item on the list — read this before you start</span>
-                    <ul>
-                        <li>Pick a <strong>storytelling framework</strong> and commit to it. SCQA headings are stubbed below; swap for Pyramid or SBI if you prefer.</li>
-                        <li>Five things must be answered: <strong>name the problem</strong> · what you asked AI to do <strong>and why</strong> · what it contributed <strong>versus what you did</strong> · how the AI-assisted approach <strong>changed or improved</strong> the outcome.</li>
-                        <li>Include your <strong>AI Task Canvas</strong> — get the template from Canvas.</li>
-                        <li>Include the <strong>final deliverable or a link to it</strong>. Your project video belongs here.</li>
-                        <li>Strongest subject available to you: <strong>your technical portfolio site</strong>. You have a specific, verifiable story with a commit history behind it. Be concrete — name the feature, name what you overrode.</li>
-                    </ul>
-                </div>
-            </section>
 
-            <section class="reveal">
+            <section class="reveal prose">
                 <h2>Situation</h2>
-                <p class="placeholder">Where things stood.</p>
+                <p>I bake a lot, from my YouTube channel to the baking business I ran. Baking from a recipe on your phone is annoying in a very specific way: your hands are covered in flour or butter, so you either smudge the screen to scroll or lose your place. And half the time, the real question isn't how to make something. It's what you can even make with what's already in your kitchen.</p>
+                <p>So I built Crumb, a native iOS baking assistant for those two problems.</p>
             </section>
 
-            <section class="reveal">
+            <section class="reveal prose">
                 <h2>Complication</h2>
-                <p class="placeholder">What made it hard.</p>
+                <p>Crumb was my first big native iOS app. I was working in SwiftUI with an MVVM structure, Supabase for accounts and data, and Combine to keep everything in sync. On top of that, the main feature had to work without touching the phone at all, in a kitchen with a mixer running.</p>
+                <p>There are several ways to add voice control on iOS, and I didn't know which one would actually hold up while someone is baking.</p>
             </section>
 
-            <section class="reveal">
+            <section class="reveal prose">
                 <h2>Question</h2>
-                <p class="placeholder">The question that framed the work.</p>
+                <p>Could I build a baking assistant you never have to touch, that also knows what you can bake with what you already have, and still understand every part of it myself?</p>
             </section>
 
-            <section class="reveal">
+            <section class="reveal prose">
                 <h2>Answer</h2>
-                <p class="placeholder">What you did, what you asked AI to do and why, what it contributed versus what you did yourself, and how the result was different because of it.</p>
+                <p>I built two main features. Kitchen Mode listens for simple words like “next,” “back,” “repeat,” and “stop,” reads each step out loud, and keeps the screen awake. It uses Apple’s Speech framework, and the voice recognition runs on the phone itself. The smart pantry takes the ingredients you have, sends them to the Spoonacular API, and shows recipes ranked by how many of your ingredients they use.</p>
+                <h4 class="project-label">What I asked Claude to do, and why</h4>
+                <p>I used Claude as a fast, patient iOS mentor. I asked it to help with SwiftUI layouts, setting up the Speech framework for Kitchen Mode, calling the Spoonacular API, organizing the app with MVVM, and debugging. I was new to native iOS, and Claude let me get unstuck in minutes instead of digging through documentation for hours.</p>
+                <h4 class="project-label">Where Claude got it wrong</h4>
+                <p>For voice control, Claude kept pointing me toward different frameworks than the one I ended up using. I tried its suggestions, went back and forth with it, tested what actually worked in my kitchen, and landed on Apple’s Speech framework myself. Claude gave me options. Deciding which one was right was my job, and that’s what human in the loop means to me.</p>
+                <h4 class="project-label">What I did myself</h4>
+                <p>The idea, the design, the app logic, and the testing were all mine. I decided what Crumb should do and how it should look, how Kitchen Mode should respond to each command, and how the pantry should rank recipes. I tested it by actually baking with it.</p>
+                <h4 class="project-label">How AI changed the outcome</h4>
+                <p>Claude let me explore more options than I would have alone, and I finished much faster. But the version that shipped is the one I chose and tested, not the first thing it suggested.</p>
             </section>
 
             <section class="reveal">
                 <h2>AI Task Canvas</h2>
-                <div class="todo">
-                    <span class="todo-label">Required</span>
-                    Fill out the canvas template from Canvas, export it as a PDF or PNG into
-                    <strong>assets/</strong>, and it will display here.
-                </div>
-                <object class="doc-embed" data="assets/ai-task-canvas.pdf" type="application/pdf">
-                    <p class="embed-fallback"><a href="assets/ai-task-canvas.pdf">Download the AI Task Canvas (PDF)</a></p>
-                </object>
+                <p class="canvas-intro">How I framed the request that mattered most: getting Kitchen Mode&#39;s voice control working.</p>
+                <dl class="canvas-grid">
+                    <div><dt>Role</dt><dd>An experienced iOS engineer who knows SwiftUI and Apple’s Speech framework, and can explain things to someone new to native iOS.</dd></div>
+                    <div><dt>Task</dt><dd>Compare ways to add hands-free voice commands to a SwiftUI app, then help me set up the one I choose.</dd></div>
+                    <div><dt>Purpose</dt><dd>Build Kitchen Mode, so a baker can move through recipe steps without touching their phone. Longer term: ship Crumb and get comfortable building native iOS apps.</dd></div>
+                    <div><dt>Audience</dt><dd>Me. I’m the one who has to understand the code and keep it working.</dd></div>
+                    <div><dt>Context</dt><dd>Crumb is a SwiftUI app with an MVVM structure, Supabase for accounts and data, and Combine. Kitchen Mode shows one recipe step at a time. It will be used in a noisy kitchen by someone whose hands are messy.</dd></div>
+                    <div><dt>Constraints</dt><dd>Explain the tradeoffs instead of just picking for me. Keep code small enough that I understand every line. Flag anything you’re unsure works on current iOS instead of guessing.</dd></div>
+                    <div><dt>Output</dt><dd>A short comparison list of the options, then a minimal code example for the one I pick.</dd></div>
+                </dl>
             </section>
 
             <section class="reveal">
                 <h2>The deliverable</h2>
-                <div class="todo">
-                    <span class="todo-label">Put your project video here</span>
-                    If it is on YouTube, paste the embed URL into the iframe below. If it is a
-                    local file, tell me and I will swap the iframe for a video tag.
-                </div>
                 <div class="video-embed">
-                    <iframe src="" title="Project walkthrough video" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/UtPPy9PcS8g" title="I Built the Ultimate Baking Assistant: Crumb walkthrough" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
                 <div class="btn-row">
-                    <a class="btn" href="https://grcfu.github.io" target="_blank" rel="noopener">View the live site</a>
-                    <a class="btn secondary" href="https://github.com/grcfu/grcfu.github.io" target="_blank" rel="noopener">Source on GitHub</a>
+                    <a class="btn" href="https://www.youtube.com/watch?v=UtPPy9PcS8g" target="_blank" rel="noopener">Watch on YouTube</a>
+                    <a class="btn secondary" href="https://github.com/grcfu/crumb" target="_blank" rel="noopener">See the code</a>
                 </div>
             </section>
             <div class="ai-disclosure reveal">

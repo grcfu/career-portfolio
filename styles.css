@@ -1004,3 +1004,27 @@ sup { line-height: 0; font-size: 0.7em; }
 }
 .source-list li + li { margin-top: 0.5rem; }
 .source-list + h2 { margin-top: 2rem; }
+
+/* ============================================
+   AI TASK CANVAS
+   The seven canvas elements as a two-column card: element on the left,
+   what I wrote for it on the right.
+   ============================================ */
+.canvas-intro { max-width: 68ch; color: var(--text-secondary); }
+.canvas-grid {
+    margin-top: 1.2rem; padding: 0.6rem 1.6rem;
+    background-image: var(--paper);
+    border: 1px solid rgba(62, 39, 35, 0.12);
+    box-shadow: 4px 5px 0 rgba(62, 39, 35, 0.05);
+}
+.canvas-grid div {
+    display: grid; grid-template-columns: 8rem 1fr; gap: 1.2rem;
+    padding: 0.85rem 0; border-bottom: 1px dashed var(--accent-pink-dark);
+}
+.canvas-grid div:last-child { border-bottom: none; }
+.canvas-grid dt { font-family: var(--font-display); font-style: italic; font-size: 1.1rem; }
+.canvas-grid dd { margin: 0; color: var(--text-secondary); max-width: 62ch; }
+@media (max-width: 600px) {
+    .canvas-grid { padding: 0.4rem 1rem; }
+    .canvas-grid div { grid-template-columns: 1fr; gap: 0.3rem; }
+}
