@@ -1054,3 +1054,23 @@ sup { line-height: 0; font-size: 0.7em; }
 .episode-notes { max-width: 68ch; margin-left: 1.2rem; }
 .episode-notes li + li { margin-top: 0.7rem; }
 .prose p + .video-embed { margin-top: 1.6rem; }
+
+/* ============================================
+   HOME: THREAD LINE AND GRADER CHECKLIST
+   One line that ties the pages together, and the point table folded
+   away at the bottom so it is there for graders without leading the page.
+   ============================================ */
+.home-thread {
+    max-width: 52ch; margin-top: 1rem;
+    font-family: var(--font-display); font-style: italic; font-size: 1.15rem; color: var(--text-primary);
+}
+.for-graders {
+    padding: 0.9rem 1.3rem;
+    background-image: var(--paper); border: 1px dashed rgba(62, 39, 35, 0.25);
+}
+.for-graders summary {
+    cursor: pointer; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--sage-ink);
+}
+.for-graders summary:focus-visible { outline: 2px solid var(--accent-pink-dark); outline-offset: 3px; }
+.for-graders[open] summary { margin-bottom: 1rem; }
