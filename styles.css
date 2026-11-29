@@ -987,7 +987,10 @@ a:focus-visible, button:focus-visible, .hub-card:focus-visible {
 .project p { max-width: 68ch; text-wrap: pretty; }
 .project h3 { margin-bottom: 0; }
 .project .btn-row { margin-top: 1.8rem; }
-.project-print { max-width: 640px; margin: 2.6rem 0 2.4rem 0.4rem; }
+.project-print { width: 100%; max-width: 68ch; margin: 2.6rem 0 2.4rem; transform: rotate(-0.3deg); }
+@media (max-width: 600px) {
+    .project-print { transform: none; margin: 2rem 0; }
+}
 .nowrap { white-space: nowrap; }
 
 /* ============================================
