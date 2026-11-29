@@ -1028,3 +1028,24 @@ sup { line-height: 0; font-size: 0.7em; }
     .canvas-grid { padding: 0.4rem 1rem; }
     .canvas-grid div { grid-template-columns: 1fr; gap: 0.3rem; }
 }
+
+/* ============================================
+   CAREER ARTIFACTS
+   An audio player for each interview, with the transcript folded away
+   underneath so the write-up stays the focus.
+   ============================================ */
+.artifact-format {
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--sage-ink);
+}
+.artifact-audio { display: block; width: 100%; max-width: 520px; margin: 1rem 0; }
+.transcript {
+    max-width: 68ch; margin: 1rem 0 0.5rem; padding: 0.8rem 1.2rem;
+    background-image: var(--paper); border: 1px solid rgba(62, 39, 35, 0.12);
+}
+.transcript summary { cursor: pointer; font-weight: 600; }
+.transcript summary:focus-visible { outline: 2px solid var(--accent-pink-dark); outline-offset: 3px; }
+.transcript .transcript-note { margin-top: 0.8rem; font-size: 0.85rem; font-style: italic; color: var(--text-muted); }
+.transcript dl div { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0.8rem; padding: 0.45rem 0; }
+.transcript dt { font-weight: 700; color: var(--text-primary); }
+.transcript dd { margin: 0; color: var(--text-secondary); }
