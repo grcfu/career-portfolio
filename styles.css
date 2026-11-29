@@ -828,7 +828,8 @@ a:focus-visible, button:focus-visible, .hub-card:focus-visible {
    RESUME PRINT
    The image version, mounted like a taped sheet; clicking it opens the PDF.
    ============================================ */
-.resume-print {
+.resume-print,
+.project-print {
     position: relative;
     max-width: 780px;
     margin: 2rem auto 0;
@@ -838,7 +839,9 @@ a:focus-visible, button:focus-visible, .hub-card:focus-visible {
     transform: rotate(-0.4deg);
 }
 .resume-print::before,
-.resume-print::after {
+.resume-print::after,
+.project-print::before,
+.project-print::after {
     content: '';
     position: absolute;
     top: -0.6rem;
@@ -848,9 +851,12 @@ a:focus-visible, button:focus-visible, .hub-card:focus-visible {
     border-left: 1px dashed rgba(255, 255, 255, 0.7);
     border-right: 1px dashed rgba(255, 255, 255, 0.7);
 }
-.resume-print::before { left: 1.5rem; transform: rotate(-4deg); }
-.resume-print::after { right: 1.5rem; transform: rotate(3deg); background-color: color-mix(in srgb, var(--accent-sage) 75%, transparent); }
-.resume-print img { display: block; width: 100%; height: auto; }
+.resume-print::before,
+.project-print::before { left: 1.5rem; transform: rotate(-4deg); }
+.resume-print::after,
+.project-print::after { right: 1.5rem; transform: rotate(3deg); background-color: color-mix(in srgb, var(--accent-sage) 75%, transparent); }
+.resume-print img,
+.project-print img { display: block; width: 100%; height: auto; }
 
 /* ============================================
    PAGE STEPS
@@ -967,3 +973,15 @@ a:focus-visible, button:focus-visible, .hub-card:focus-visible {
 @media (max-width: 600px) {
     .adjective-notes div { grid-template-columns: 1fr; gap: 0.6rem; }
 }
+
+/* ============================================
+   PROJECT WRITE-UPS
+   Small labels over each part of a project, and the taped screenshot
+   sized down to sit inside the text column.
+   ============================================ */
+.project-label {
+    margin: 1.4rem 0 0.35rem;
+    font-family: var(--font-body); font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--sage-ink);
+}
+.project-print { max-width: 640px; margin: 2rem auto 1.5rem; }
