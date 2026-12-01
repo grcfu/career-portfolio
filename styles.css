@@ -1072,6 +1072,7 @@ sup { line-height: 0; font-size: 0.7em; }
     background-image: var(--paper); border: 1px dashed rgba(62, 39, 35, 0.25);
 }
 .for-graders h2 { margin-top: 0; }
+.checklist-total { color: var(--text-muted); margin-bottom: 0.6rem; }
 
 /* Leave room for the sticky nav when a link jumps to a section. */
 [id] { scroll-margin-top: 6rem; }
