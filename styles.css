@@ -538,7 +538,7 @@ main { padding-bottom: clamp(3rem, 8vw, 5rem); }
     font-family: var(--font-body); font-size: 0.66rem; letter-spacing: 0.18em;
     text-transform: uppercase; color: var(--sage-ink); font-weight: 700; margin-bottom: 0.7rem;
 }
-.ai-disclosure p { color: var(--text-secondary); }
+.ai-disclosure p { color: var(--text-secondary); padding-right: 4.2rem; }
 .ai-disclosure a { color: var(--text-primary); font-weight: 600; }
 .ai-disclosure dl { margin-top: 0.6rem; }
 .ai-disclosure dt { font-weight: 700; font-size: 0.74rem; margin-top: 0.6rem; }
@@ -1082,3 +1082,21 @@ sup { line-height: 0; font-size: 0.7em; }
 
 /* Leave room for the sticky nav when a link jumps to a section. */
 [id] { scroll-margin-top: 6rem; }
+
+/* Brand guide icon chips: each site icon shown on a plain cream chip. */
+.icon-chip {
+    display: flex; align-items: center; justify-content: center;
+    background-color: var(--bg-primary, #EEEBE7);
+    padding: 1rem;
+}
+.icon-chip svg { width: 100%; max-width: 72px; height: auto; overflow: visible; }
+.icon-chip svg[viewBox="0 0 240 30"],
+.icon-chip svg[viewBox="0 0 40 6"] { max-width: none; }
+.icon-chip-sprig { color: var(--accent-sage); }
+.icon-tape {
+    display: block; width: 5rem; height: 1.2rem;
+    transform: rotate(-3deg);
+    background-color: color-mix(in srgb, var(--accent-pink) 62%, var(--white));
+    border-left: 1px dashed rgba(255, 255, 255, 0.6);
+    border-right: 1px dashed rgba(255, 255, 255, 0.6);
+}
