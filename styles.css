@@ -578,6 +578,12 @@ main { padding-bottom: clamp(3rem, 8vw, 5rem); }
 }
 .point-table td a:hover, .point-table td a:focus-visible { background-size: 100% 1px; color: #B8798C; }
 .point-table td.num { text-align: right; font-weight: 600; width: 90px; }
+.point-table tr.subtotal td { font-weight: 700; border-top: 2px solid var(--text-primary); }
+.point-table tr.extra-head td {
+    font-family: var(--font-body); font-style: normal; font-size: 0.62rem; font-weight: 700;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted);
+    padding-top: 1.4rem;
+}
 .point-table tr.total td { font-weight: 700; border-top: 2px solid var(--text-primary); border-bottom: none; }
 .point-table tr.total td.num { position: relative; font-size: 1.05rem; }
 .point-table tr.total td.num::after {
