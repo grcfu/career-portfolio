@@ -5,7 +5,7 @@
    ============================================ */
 
 :root {
-    /* Colors — Cream / Blush / Espresso */
+    /* Colors: Cream / Blush / Espresso */
     --bg-primary: #EEEBE7;
     --bg-secondary: #E5E1DC;
     --bg-dark: #442F2A;
@@ -47,7 +47,7 @@ body {
     overflow-x: hidden;
 }
 
-/* Subtle film grain overlay — same as the main site */
+/* Subtle film grain overlay, same as the main site */
 body::after {
     content: '';
     position: fixed;
@@ -202,7 +202,7 @@ p + p { margin-top: 1rem; }
 main { padding-bottom: clamp(3rem, 8vw, 5rem); }
 
 /* ============================================
-   SCAFFOLD / TODO BLOCKS — delete as you fill in
+   SCAFFOLD / TODO BLOCKS: delete as you fill in
    ============================================ */
 .todo {
     border: 1.5px dashed var(--accent-pink-dark);
